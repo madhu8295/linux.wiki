@@ -41,7 +41,7 @@
 |Total Rating| | | | 2 |  || 4 |
 
 
- |Bad Rating = |2|Good Rating |4|   
+ |Bad Service= |2|Good Service |4|   
 |---|---------|--|--------|
 
 

@@ -12,12 +12,12 @@
 |      |       | Bad Service |  |  |Good Service  |     |      |
 |----- |------ |------------ |--|--|--------------|-----|------|
 | **Attributes**   | **Sub-attributes**| **Purchase new car** | **Test-case Status**  |**Decimal value**| **Booking and visit Hotel** |  **Test-case Status** |**Decimal value**|
-| || **test case** | | |**test case** | |
-|Booking |Documents Requirements |Showroom  staff were not clear for required documents to buy a car at the time of booking |0 | |Hotel staff were cleared for required documents to the time of booking | 1|
+| || **test case**| | |**test case** | |
+|Booking|Documents Requirements |Showroom  staff were not clear for required documents to buy a car at the time of booking |0 | |Hotel staff were cleared for required documents to the time of booking | 1|
 |     |Booking slip| they were not provided the booking slip at the time of booking |0||they were  provided the booking slip at the time of booking |1| 
 |     |Confirmation Notification| they were not notify that our car booking is  done.|0||they were notify that hotel booking is done |1|
 |     |Booking Amount|they were booked our car at only 2% of ex-showroom price |1||they booked hotel at 100% amount |0|
-|Total | | |1|0.25| | 3|0.75|
+|Total| | |1|0.25| | 3|0.75|
 |Service Quality | Covid Protocol|all showroom staff were properly wear a mask and maintain social distance |1||all showroom staff were properly wear a mask and maintain social distance |1|
 |         |  Communication|Receptionist  were talking in only english |0||but in hotel Receptionist  were ask for the comftable languge befor providing any information|1|
 |   |  Well uniform |their staff such manager, employee and guards were not  wear uniform as per their position|0||their staff such manager, employee and guards were wear unifrom as per their position |1|

@@ -7,11 +7,14 @@ MariaDB Server is one of the most popular open source relational databases
 
 ### Steps to install docker
 
-1. install docker on centos.
+**1. install docker on centos.**
 
-`yum install docker -y`
 
-2. start and enable docker.
+`sudo yum-config-manager --add-repo  https://download.docker.com/linux/centos/docker-ce.repo`
+
+`sudo yum install docker-ce docker-ce-cli containerd.io`
+
+**2. start and enable docker.**
 
 `systemctl start docker`
 

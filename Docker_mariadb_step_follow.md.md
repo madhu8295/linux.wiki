@@ -14,6 +14,14 @@ MariaDB Server is one of the most popular open source relational databases
 
 `sudo yum install docker-ce docker-ce-cli containerd.io`
 
+**if you using AWS follow these steps:**
+
+`sudo yum update -y`
+
+`sudo amazon-linux-extras install docker`
+
+`sudo yum install docker`
+
 **2. start and enable docker.**
 
 `systemctl start docker`
